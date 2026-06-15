@@ -1,0 +1,7 @@
+- HTML stands for HyperText markup language 
+- Every HTML page has: DOCTYPE, html, head, body
+- Tags come in pairs: <h1> opens, </h1> closes
+- h1-h6 are headings (h1 is biggest)
+- <p> is a paraghaph
+- <ul> is an unorsered list, <li> is each item
+- Live Server refreshes the browser when I save
